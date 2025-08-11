@@ -5,7 +5,19 @@
 
 # **Requirements**
 Python: 3.1x
-Install the dependencies: `pip install requests colorama pycryptodome`
+Install the dependencies: `pip install requests colorama pycryptodome discord.py`
+
+# Discord Bot
+```
+python bot.py
+```
+
+# **Decrypt**
+Run the decryption script:
+```
+python auto.py
+```
+
 
 # **Load key data**
 Run the following command to load the key:
